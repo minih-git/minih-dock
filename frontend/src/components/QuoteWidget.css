@@ -1,0 +1,23 @@
+.quote-widget {
+  text-align: center;
+  padding: 1rem;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.2s, opacity 0.2s;
+  margin-top: auto; /* Push to bottom if in flex container */
+  width: 100%;
+}
+
+.quote-widget:hover {
+  transform: scale(1.02);
+  opacity: 0.8;
+}
+
+.quote-widget p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-color);
+  font-style: italic;
+  opacity: 0.8;
+  font-family: 'KaiTi', 'STKaiti', serif; /* Use a serif/handwritten style font for quotes */
+}
